@@ -38,7 +38,6 @@ I specialize in WordPress, Webflow, Framer, PHP, JavaScript, React, and WooComme
 
 | Project | What it does | Built with |
 | :--- | :--- | :--- |
-| [**SiteSuitcase**](https://github.com/bijoycodes/SiteSuitcase) | Moves a whole WordPress site to another server with one file and no size limit | PHP |
 | [**MCP Commerce Connector**](https://github.com/bijoycodes/MCP-Commerce-Connector) | WordPress plugin that exposes an MCP server through a REST API endpoint for WooCommerce | PHP |
 | [**WooCommerce Ajax Filter**](https://github.com/bijoycodes/WooCommerce-Filter-with-Ajax-with-Elementor-Integration) | Filters products by category, price, and attributes in real time, with an Elementor widget | PHP |
 | [**WP User Switcher**](https://github.com/bijoycodes/WP-User-Switcher) | Lets administrators log in as any other user from an admin page and switch back | PHP |
